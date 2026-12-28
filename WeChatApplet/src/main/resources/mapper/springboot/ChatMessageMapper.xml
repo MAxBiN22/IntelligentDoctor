@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fw.springboot.mapper.ChatMessageMapper">
+    <select id="getSessionRecording" resultType="com.fw.springboot.WS.pojo.Message">
+        SELECT chat_message.*, from_user.avatar AS from_avatar, to_user.avatar AS to_avatar
+        FROM chat_message
+        JOIN wx_user AS from_user ON chat_message.from_id = from_user.id
+        JOIN wx_user AS to_user ON chat_message.to_id = to_user.id
+        WHERE (chat_message.from_id = #{id} OR chat_message.to_id = #{id})
+        AND (chat_message.send_date, chat_message.id) IN (
+          SELECT MAX(send_date), MAX(id)
+          FROM chat_message
+          WHERE (chat_message.from_id = #{id} AND chat_message.to_id = chat_message.to_id)
+          OR (chat_message.to_id = #{id} AND chat_message.from_id = chat_message.from_id)
+          GROUP BY
+          CASE
+            WHEN chat_message.from_id = #{id} THEN chat_message.to_id
+            ELSE chat_message.from_id
+          END
+        );
+
+    </select>
+    <select id="getHistoryMessage" resultType="com.fw.springboot.WS.pojo.Message">
+        SELECT *
+        FROM chat_message
+        WHERE
+          (from_id = #{MyId} AND to_id = #{otherId})
+          OR
+          (from_id = #{otherId} AND to_id = #{MyId})
+        ORDER BY send_date;
+    </select>
+</mapper>

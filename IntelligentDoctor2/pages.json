@@ -1,0 +1,207 @@
+{
+	"easycom": {
+			"^u-(.*)": "uview-ui/components/u-$1/u-$1.vue"
+	},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/menu/index",
+			"style": {
+				"navigationBarTitleText": "智慧校医"
+			}
+		},
+		{
+			"path": "pages/menu/order/index",
+			"style": {
+				"navigationBarTitleText": "预约"
+			}
+		},
+		{
+			"path": "pages/menu/add/index",
+			"style": {
+				"navigationBarTitleText": "预约"
+			}
+		},
+		{
+			"path": "pages/message/index",
+			"style": {
+				"navigationBarTitleText": "消息"
+			}
+		},
+		{
+			"path": "pages/pharmacy/index",
+			"style": {
+				"navigationBarTitleText": "药房"
+			}
+		},
+		{
+			"path": "pages/pharmacy/search",
+			"style": {
+				"navigationBarTitleText": "搜索"
+			}
+		},
+		{
+			"path" : "pages/pharmacy/orderSubmission",
+			"style" : 
+			{
+				"navigationBarTitleText" : "订单提交",
+				"enablePullDownRefresh" : false,
+				"navigationBarBackgroundColor": "#c7dcef"
+			}
+		},
+		{
+			"path" : "pages/pharmacy/remark",
+			"style" : 
+			{
+				"navigationBarTitleText" : "添加备注",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path": "pages/user/index",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/user/management",
+			"style": {
+				"navigationBarTitleText": "账户管理"
+			}
+		},
+		{
+			"path": "pages/message/chat",
+			"style": {
+				"navigationBarTitleText": "聊天区"
+			}
+		},
+		{
+			"path": "pages/voiceDetect/index",
+			"style": {
+				"navigationBarTitleText": "聊天区"
+			}
+		},
+		{
+			"path": "pages/user/pharmacyControl",
+			"style": {
+				"navigationBarTitleText": "药房管理"
+			}
+		},
+		{
+			"path": "pages/user/reservationControl",
+			"style": {
+				"navigationBarTitleText": "预约表管理"
+			}
+		},
+		{
+			"path": "pages/user/healthPopularizationControl",
+			"style": {
+				"navigationBarTitleText": "健康科普管理"
+			}
+		},
+		{
+			"path": "pages/user/personalData",
+			"style": {
+				"navigationBarTitleText": "个人资料"
+			}
+		},
+		{
+			"path": "pages/user/about-us",
+			"style": {
+				"navigationBarTitleText": "关于我们"
+			}
+		},
+		{
+			"path": "pages/menu/more/index",
+			"style": {
+				"navigationBarTitleText": "更多"
+			}
+		},
+		{
+			"path": "pages/menu/components/rotaControl",
+			"style": {
+				"navigationBarTitleText": "值班表设置"
+			}
+		},
+		{
+			"path": "pages/user/MemberControl",
+			"style": {
+				"navigationBarTitleText": "用户管理"
+			}
+		},
+		{
+			"path": "pages/menu/hknow/activityInfoCmpt",
+			"style": {
+				"navigationBarTitleText": "健康科普详情"
+			}
+		},
+		{
+			"path": "pages/menu/hknow/hknow",
+			"style": {
+				"navigationBarTitleText": "健康科普"
+			}
+		},
+		{
+			"path": "pages/menu/hknow/addHealthPopularization",
+			"style": {
+				"navigationBarTitleText": "健康科普添加"
+			}
+		},
+		{
+			"path": "pages/forum/index",
+			"style": {
+				"navigationBarTitleText": "论坛"
+			}
+		},
+		{
+			"path": "pages/forum/addPost/index",
+			"style": {
+				"navigationBarTitleText": "我要发帖"
+			}
+		},
+		{
+			"path": "pages/forum/Post/index",
+			"style": {
+				"navigationBarTitleText": "帖子"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+	    "borderStyle": "white",
+	    "backgroundColor": "#fff",
+	    "color": "#555",
+	    "selectedColor": "#24afd6",
+	    "list": [
+	      {
+	        "text": "首页",
+	        "pagePath": "pages/menu/index",
+	        "iconPath": "static/tabbar/index-a.png",
+	        "selectedIconPath": "static/tabbar/index.png"
+	      },
+	      {
+	        "text": "消息",
+	        "pagePath": "pages/message/index",
+	        "iconPath": "static/tabbar/chat.png",
+	        "selectedIconPath": "static/tabbar/chat-a.png"
+	      },
+	      {
+	        "text": "论坛",
+	        "pagePath": "pages/forum/index",
+	        "iconPath": "/static/tabbar/forumWhile.png",
+	        "selectedIconPath": "/static/tabbar/forumBlack.png"
+	      },
+	      {
+	        "text": "我的",
+	        "pagePath": "pages/user/index",
+	        "iconPath": "static/tabbar/user.png",
+	        "selectedIconPath": "static/tabbar/user-a.png"
+	      }
+	    ]
+	  },
+	"uniIdRouter": {}
+}

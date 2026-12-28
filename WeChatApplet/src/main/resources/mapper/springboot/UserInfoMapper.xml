@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fw.springboot.mapper.UserInfoMapper">
+
+    <update id="updateAvatarUsername">
+        update wx_user set avatar = #{avatar},username = #{username} where id = #{id}
+    </update>
+    <select id="getUserById" resultType="com.fw.springboot.pojo.UserInfo.UserInfo">
+        select * from wx_user where id = #{userId}
+    </select>
+</mapper>
